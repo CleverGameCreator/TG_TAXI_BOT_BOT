@@ -1,0 +1,17 @@
+# Папки виртуального окружения
+.venv/
+virtual/
+env/
+
+# Файлы с переменными окружения
+.env
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы IDE
+.idea/
+.vscode/
